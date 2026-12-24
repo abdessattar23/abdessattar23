@@ -70,8 +70,8 @@ text, tspan {white-space: pre;}
 <tspan x="520" y="30">abdessattar@elyagoubi</tspan> -——————————————————————————————————-—-
 <tspan x="520" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Linux, Windows 11</tspan>
 <tspan x="520" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> .................. </tspan><tspan class="value" id="age_data">19 years, 1 month, 16 days</tspan>
-<tspan x="520" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">Sofrecom (Orange Group), Morocco</tspan>
-<tspan x="520" y="110" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">Software Engineer, Java</tspan>
+<tspan x="520" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">Rabat, Morocco</tspan>
+<tspan x="520" y="110" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">Java &amp; Spring Developer</tspan>
 <tspan x="520" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Cursor, IntelliJ IDEA, VS Code</tspan>
 <tspan x="520" y="150" class="cc">. </tspan>
 <tspan x="520" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">Java, TypeScript, Python, Go</tspan>
@@ -85,7 +85,7 @@ text, tspan {white-space: pre;}
 <tspan x="520" y="350" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">elyagoubiabdessattar@gmail.com</tspan>
 <tspan x="520" y="370" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">mohammed-abdessetar-elyagoubi</tspan>
 <tspan x="520" y="390" class="cc">. </tspan><tspan class="key">X</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">AbdessattarElya</tspan>
-<tspan x="520" y="410" class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">abdessattar.is-a.dev</tspan>
+<tspan x="520" y="410" class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">abdessattar.dev</tspan>
 <tspan x="520" y="450">- GitHub Stats</tspan> -—————————————————————————————————————————-—-
 <tspan x="520" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> ... </tspan><tspan class="value" id="repo_data">228</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">264</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ............ </tspan><tspan class="value" id="star_data">65</tspan>
 <tspan x="520" y="490" class="cc">. </tspan><tspan class="key">Commmits</tspan>:<tspan class="cc" id="commit_data_dots"> ................. </tspan><tspan class="value" id="commit_data">3,789</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ........ </tspan><tspan class="value" id="follower_data">20</tspan>
