@@ -6,5 +6,8 @@
 </a>
 
 **Mohammed Abdessetar Elyagoubi**  
-Software Engineer, Java/Spring @ Sofrecom (Orange), Rabat  
-Production microservices. OpenTelemetry Java contributor. Speaking at Devoxx Morocco 2026.
+Java developer · OpenTelemetry Java contributor · Conference speaker
+
+I write and speak about Java, observability and open source at [abdessattar.dev](https://abdessattar.dev).
+
+I speak for myself. My views are my own and do not represent my current or former employers or the communities I contribute to.
